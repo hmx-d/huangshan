@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>H5 公网访问测试</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:24px;font-family:system-ui,-apple-system,"PingFang SC",sans-serif;background:#f6f7f9;color:#20242b;min-height:100svh;display:grid;place-items:center}main{width:100%;max-width:420px;background:white;padding:28px 24px;border-radius:20px;border:1px solid #e7e9ed}h1{font-size:24px;line-height:1.4;margin:0 0 16px}p{font-size:16px;line-height:1.7;margin:12px 0;color:#505966}button{width:100%;min-height:48px;margin-top:16px;background:#16634c;border:0;border-radius:12px;color:white;font:600 16px system-ui;cursor:pointer}button:focus-visible{outline:3px solid #87bfad;outline-offset:4px}#result{min-height:54px;color:#16634c}small{font-size:14px;color:#657080;line-height:1.6;display:block;border-top:1px solid #e7e9ed;padding-top:16px;margin-top:12px}
+</style>
+</head>
+<body><main><h1>H5 页面已打开</h1><p>这是黄山路线项目的公网连通测试页，暂未开始设计具体方案。</p><p>请关闭手机 Wi-Fi，使用移动网络打开此链接，再点击下方按钮。</p><button id="test" type="button">测试页面交互</button><p id="result" role="status" aria-live="polite">等待点击测试。</p><small>无需安装 App。能通过移动网络打开并完成点击，即可确认这台手机的访问链路可用。</small></main><script>document.getElementById('test').addEventListener('click',()=>{document.getElementById('result').textContent='点击成功，页面交互正常。测试时间：'+new Date().toLocaleTimeString('zh-CN');});</script></body>
+</html>
